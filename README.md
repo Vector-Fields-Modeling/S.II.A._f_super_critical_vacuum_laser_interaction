@@ -5,12 +5,12 @@ This component implements the algorithmic definition and numerical modeling of m
 ## 📊 Visual Output
 
 The script renders a comprehensive layout composed of dos analytical views:
-* **Quantum Radiation Reaction Dynamics:** An advanced tracking plot displaying the relativistic energy (\(\gamma\)) of an injected electron. It documents the severe, discrete energy drops (Quantum Collapses) that occur when the particle triggers massive photonic conversions.
-* **Evolution of \(\chi_e\) over the Schwinger Barrier:** A timeline showing the invariant parameter scaling past the critical threshold. It includes a red dashed mathematical barrier at \(\chi_e = 1\) to demonstrate threshold saturation under pure vacuum conditions.
+* **Quantum Radiation Reaction Dynamics:** An advanced tracking plot displaying the relativistic energy $\(\gamma\)$ of an injected electron. It documents the severe, discrete energy drops (Quantum Collapses) that occur when the particle triggers massive photonic conversions.
+* **Evolution of \(\chi_e\) over the Schwinger Barrier:** A timeline showing the invariant parameter scaling past the critical threshold. It includes a red dashed mathematical barrier at $\chi_e = 1$ to demonstrate threshold saturation under pure vacuum conditions.
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Direct simulation of an unattenuated instantaneous field reaching \(E_{\text{Schwinger}} = 1.32 \times 10^{18}\) V/m, utilizing an enhanced transition probability function \(P = 0.28 \cdot (1 - e^{-\chi_e^2})\) that drives the system toward cascade saturation.
+* **Mathematical Foundations:** Direct simulation of an unattenuated instantaneous field reaching $E_{\text{Schwinger}} = 1.32 \times 10^{18}$ V/m, utilizing an enhanced transition probability function $\[P = 0.28 \cdot (1 - e^{-\chi_e^2})\]$ that drives the system toward cascade saturation.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Executed over an extended 1200-step temporal matrix at a fixed attosecond scale to resolve asymptotic behavior at the peak focus.
 
