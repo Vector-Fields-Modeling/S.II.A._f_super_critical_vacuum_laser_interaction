@@ -10,7 +10,7 @@ The script renders a comprehensive layout composed of dos analytical views:
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Direct simulation of an unattenuated instantaneous field reaching $E_{\text{Schwinger}} = 1.32 \times 10^{18}$ V/m, utilizing an enhanced transition probability function $\[P = 0.28 \cdot (1 - e^{-\chi_e^2})\]$ that drives the system toward cascade saturation.
+* **Mathematical Foundations:** Direct simulation of an unattenuated instantaneous field reaching $E_{\text{Schwinger}} = 1.32 \times 10^{18}$ V/m, utilizing an enhanced transition probability function $P = 0.28 \cdot (1 - e^{-\chi_e^2})$ that drives the system toward cascade saturation.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Executed over an extended 1200-step temporal matrix at a fixed attosecond scale to resolve asymptotic behavior at the peak focus.
 
